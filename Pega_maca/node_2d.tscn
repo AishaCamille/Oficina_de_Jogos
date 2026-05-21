@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://e2ij6cpn8nbr"]
+
+[ext_resource type="Texture2D" uid="uid://drd05uvx5psov" path="res://Cath the apple/Forest.jpg" id="1_wtcfe"]
+
+[node name="Node2D" type="Node2D" unique_id=1922412203]
+
+[node name="Control" type="Control" parent="." unique_id=1834880153]
+layout_mode = 3
+anchors_preset = 0
+offset_top = -1.0
+offset_right = 1153.0
+offset_bottom = 645.0
+
+[node name="Forest" type="Sprite2D" parent="Control" unique_id=873369315]
+position = Vector2(577, 324.5)
+scale = Vector2(1.1230469, 1.1197917)
+texture = ExtResource("1_wtcfe")
