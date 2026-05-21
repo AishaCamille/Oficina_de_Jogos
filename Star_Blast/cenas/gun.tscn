@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://cmyva1oik0t0n"]
+
+[ext_resource type="Script" uid="uid://cuuhubish3tkd" path="res://gd/gun.gd" id="1_jnh0p"]
+[ext_resource type="AudioStream" uid="uid://b6pls0e6xg7vg" path="res://sons/Shoot.wav" id="2_3j4wp"]
+
+[node name="Gun" type="Node2D" unique_id=971510026]
+script = ExtResource("1_jnh0p")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=431640703]
+stream = ExtResource("2_3j4wp")

@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://dl1aoe72l3upp"]
+
+[ext_resource type="PackedScene" uid="uid://p4rf6ht10467" path="res://cenas/spawner.tscn" id="1_cibmi"]
+[ext_resource type="Texture2D" uid="uid://cgaugs23cqwy0" path="res://cenas/darkPurple.png" id="2_emr73"]
+[ext_resource type="PackedScene" uid="uid://c78ufifk1vcfq" path="res://cenas/player.tscn" id="3_lenm3"]
+
+[sub_resource type="Environment" id="Environment_lenm3"]
+glow_enabled = true
+glow_intensity = 0.8
+glow_hdr_scale = 1.5
+
+[node name="Game" type="Node2D" unique_id=1165846510]
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=600226977]
+repeat_size = Vector2(256, 256)
+autoscroll = Vector2(20, -10)
+repeat_times = 10
+
+[node name="DarkPurple" type="Sprite2D" parent="Parallax2D" unique_id=26722518]
+position = Vector2(554, 426)
+texture = ExtResource("2_emr73")
+
+[node name="spawner" parent="." unique_id=1160346905 instance=ExtResource("1_cibmi")]
+position = Vector2(307, -129)
+
+[node name="player" parent="." unique_id=496739964 instance=ExtResource("3_lenm3")]
+position = Vector2(524, 293)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1952781168]
+environment = SubResource("Environment_lenm3")

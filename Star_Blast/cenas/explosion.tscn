@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://duurboxh0g13i"]
+
+[ext_resource type="Texture2D" uid="uid://pivnl6mx2flu" path="res://Sprites/Meteors/meteorBrown_tiny1.png" id="1_7tyj1"]
+[ext_resource type="AudioStream" uid="uid://cywxoxgsdec4g" path="res://sons/Boom3.wav" id="2_ocyv7"]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_ocyv7"]
+particle_flag_disable_z = true
+angle_min = -676.4
+angle_max = 45.30001
+velocity_pivot = Vector3(200, 200, 0)
+direction = Vector3(200, 200, 0)
+spread = 177.135
+initial_velocity_min = 221.0
+initial_velocity_max = 276.0
+gravity = Vector3(0, 98, 0)
+
+[node name="Explosion" type="Node2D" unique_id=1346080454]
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="." unique_id=832408398]
+amount = 30
+texture = ExtResource("1_7tyj1")
+lifetime = 5.0
+one_shot = true
+explosiveness = 0.78
+process_material = SubResource("ParticleProcessMaterial_ocyv7")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1354977526]
+stream = ExtResource("2_ocyv7")
+autoplay = true

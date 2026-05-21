@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://p4rf6ht10467"]
+
+[ext_resource type="Script" uid="uid://b1hp7ekrk700c" path="res://gd/spawner.gd" id="1_er4tv"]
+[ext_resource type="PackedScene" uid="uid://cpbl3yo3cx6mp" path="res://cenas/meteoro.tscn" id="2_cx8fp"]
+
+[node name="spawner" type="Node2D" unique_id=1160346905]
+script = ExtResource("1_er4tv")
+asteroids = ExtResource("2_cx8fp")
+
+[node name="Timer" type="Timer" parent="." unique_id=1117813465]
+wait_time = 3.0
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

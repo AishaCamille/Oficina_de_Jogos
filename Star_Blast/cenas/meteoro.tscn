@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://cpbl3yo3cx6mp"]
+
+[ext_resource type="Script" uid="uid://t50rjl4hy8wt" path="res://gd/meteoro.gd" id="1_jenpm"]
+[ext_resource type="Texture2D" uid="uid://bxqopvd8pd1fu" path="res://Sprites/Meteors/spaceMeteors_001.png" id="2_ubpbt"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_jaw13"]
+bounce = 1.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_jtjj0"]
+radius = 54.037025
+
+[node name="Meteoro" type="RigidBody2D" unique_id=1224936397]
+physics_material_override = SubResource("PhysicsMaterial_jaw13")
+script = ExtResource("1_jenpm")
+
+[node name="SpaceMeteors001" type="Sprite2D" parent="." unique_id=2119904328]
+position = Vector2(1, -1)
+scale = Vector2(0.5255814, 0.51540285)
+texture = ExtResource("2_ubpbt")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1533658891]
+position = Vector2(1, 1)
+shape = SubResource("CircleShape2D_jtjj0")

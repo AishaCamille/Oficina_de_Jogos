@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://codvtmpql6vwi"]
+
+[ext_resource type="Script" uid="uid://cfyfffks20726" path="res://gd/laser.gd" id="1_8qx5b"]
+[ext_resource type="Texture2D" uid="uid://dlke0rqmm5d44" path="res://Sprites/Missiles/spaceMissiles_006.png" id="2_fomo3"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_7vci3"]
+radius = 4.0
+height = 26.0
+
+[node name="Laser" type="Area2D" unique_id=847179649]
+script = ExtResource("1_8qx5b")
+speed = 700.0
+
+[node name="SpaceMissiles006" type="Sprite2D" parent="." unique_id=1827678934]
+position = Vector2(-5.9604645e-08, -12)
+scale = Vector2(0.618421, 0.63289475)
+texture = ExtResource("2_fomo3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1960597560]
+position = Vector2(0, -11)
+shape = SubResource("CapsuleShape2D_7vci3")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=88726330]
+position = Vector2(3, -17)
+rect = Rect2(-8, -6, 11, 23)
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]

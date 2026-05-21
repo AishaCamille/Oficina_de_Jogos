@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://c78ufifk1vcfq"]
+
+[ext_resource type="Script" uid="uid://1fhet4x0ealv" path="res://gd/player.gd" id="1_unwft"]
+[ext_resource type="PackedScene" uid="uid://cmyva1oik0t0n" path="res://cenas/gun.tscn" id="3_kthid"]
+[ext_resource type="Texture2D" uid="uid://b7lr61q6e56cl" path="res://Sprites/Astronauts/spaceAstronauts_012.png" id="3_xojfc"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_15dsx"]
+radius = 23.0
+height = 48.0
+
+[node name="player" type="CharacterBody2D" unique_id=496739964]
+script = ExtResource("1_unwft")
+
+[node name="Gun" parent="." unique_id=971510026 instance=ExtResource("3_kthid")]
+position = Vector2(11, -26)
+
+[node name="SpaceAstronauts012" type="Sprite2D" parent="." unique_id=1532549492]
+position = Vector2(4.7683716e-07, 4.7683716e-07)
+rotation = -1.5768151
+scale = Vector2(1.257748, 1.219832)
+texture = ExtResource("3_xojfc")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=798406535]
+position = Vector2(1, 11)
+shape = SubResource("CapsuleShape2D_15dsx")
